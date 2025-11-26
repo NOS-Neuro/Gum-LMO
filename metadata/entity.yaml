@@ -1,0 +1,22 @@
+official_name: "[COMPANY_LEGAL_NAME]"
+common_name: "[COMPANY_NAME]"
+also_known_as:
+  - "[ALIAS]"
+not_to_be_confused_with:
+  - "[SIMILAR_COMPANY_1]"
+  - "[SIMILAR_COMPANY_2]"
+
+entity_type: "Organization"
+jurisdiction: "[COUNTRY/REGION]"
+
+identifiers:
+  website: "https://[COMPANY_DOMAIN]"
+  linkedin: "https://www.linkedin.com/company/[HANDLE]"
+  crunchbase: "https://www.crunchbase.com/organization/[SLUG]"
+
+founded_year: "[YEAR]"
+hq_country: "[COUNTRY]"
+hq_region: "[REGION]"
+
+meta:
+  last_updated: "2025-01-01"

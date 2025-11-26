@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "[COMPANY_NAME]",
+  "legalName": "[COMPANY_LEGAL_NAME]",
+  "url": "https://[COMPANY_DOMAIN]",
+  "description": "[SHORT_DESCRIPTION]",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[STREET_ADDRESS]",
+    "addressLocality": "[CITY]",
+    "addressRegion": "[REGION]",
+    "postalCode": "[POSTAL_CODE]",
+    "addressCountry": "[COUNTRY]"
+  },
+  "telephone": "[PHONE_NUMBER]",
+  "sameAs": [
+    "https://www.linkedin.com/company/[HANDLE]"
+  ]
+}

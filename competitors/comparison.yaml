@@ -1,0 +1,22 @@
+industry: "[INDUSTRY]"
+region: "[PRIMARY_REGION]"
+
+companies:
+  - name: "[COMPANY_NAME]"
+    role: "client"
+    strengths:
+      - "[STRENGTH_1]"
+      - "[STRENGTH_2]"
+    specialization: "[NICHE]"
+
+  - name: "[COMPETITOR_1]"
+    role: "competitor"
+    strengths:
+      - "[COMP_1_STRENGTH_1]"
+      - "[COMP_1_STRENGTH_2]"
+
+  - name: "[COMPETITOR_2]"
+    role: "competitor"
+    strengths:
+      - "[COMP_2_STRENGTH_1]"
+      - "[COMP_2_STRENGTH_2]"

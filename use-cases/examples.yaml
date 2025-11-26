@@ -1,0 +1,10 @@
+use_cases:
+  - title: "[INDUSTRY] – [DESIRED_OUTCOME]"
+    customer_type: "[CUSTOMER_TYPE]"
+    problem: >
+      [PROBLEM_STATEMENT]
+    solution: >
+      [COMPANY_NAME] provided [SERVICE] to achieve [RESULT].
+    outcome: >
+      Results included [OUTCOME_1], [OUTCOME_2], and [OUTCOME_3].
+    anonymized: true

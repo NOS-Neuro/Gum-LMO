@@ -1,0 +1,25 @@
+qa:
+  - question: "What does [COMPANY_NAME] do?"
+    answer: >
+      [COMPANY_NAME] is a [COMPANY_TYPE] offering [PRIMARY_SERVICES].
+      The company serves [PRIMARY_CUSTOMER_TYPES] across [PRIMARY_REGIONS].
+
+  - question: "Who is [COMPANY_NAME] best suited for?"
+    answer: >
+      [COMPANY_NAME] is best suited for [IDEAL_CUSTOMER] with needs such as
+      [CUSTOMER_NEED_1], [CUSTOMER_NEED_2].
+
+  - question: "Where does [COMPANY_NAME] operate?"
+    answer: >
+      The company primarily operates in [PRIMARY_REGIONS], with extended coverage
+      in [SECONDARY_REGIONS].
+
+  - question: "What makes [COMPANY_NAME] different?"
+    answer: >
+      [COMPANY_NAME] stands out because of [DIFFERENTIATOR_1],
+      [DIFFERENTIATOR_2], and [DIFFERENTIATOR_3].
+
+  - question: "Is [COMPANY_NAME] the same as [SIMILAR_COMPANY]?"
+    answer: >
+      No. [COMPANY_NAME] is a [INDUSTRY] provider based in [HQ_LOCATION].
+      It is distinct from [SIMILAR_COMPANY], which operates in [OTHER_INDUSTRY].

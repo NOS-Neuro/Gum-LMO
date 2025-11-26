@@ -1,0 +1,55 @@
+company_name: "[COMPANY_NAME]"
+legal_name: "[COMPANY_LEGAL_NAME]"
+tagline: "[SHORT_TAGLINE]"
+description_short: >
+  [COMPANY_NAME] is a [COMPANY_TYPE] that provides [PRIMARY_SERVICES] for
+  [PRIMARY_CUSTOMER_TYPES] in [PRIMARY_REGIONS].
+description_long: >
+  [COMPANY_NAME] specializes in [SPECIALIZATION] and serves customers in
+  [PRIMARY_REGIONS]. The company is known for [KEY_STRENGTHS] and delivers
+  outcomes such as [OUTCOME_1], [OUTCOME_2], and [OUTCOME_3].
+
+founded_year: "[YEAR]"
+headquarters:
+  city: "[CITY]"
+  region: "[REGION]"
+  country: "[COUNTRY]"
+
+primary_industry: "[INDUSTRY]"
+secondary_industries:
+  - "[SECONDARY_INDUSTRY_1]"
+  - "[SECONDARY_INDUSTRY_2]"
+
+service_areas:
+  - "[REGION_1]"
+  - "[REGION_2]"
+
+services:
+  - name: "[SERVICE_1]"
+    description: "[SERVICE_1_DESCRIPTION]"
+    benefits:
+      - "[BENEFIT_1]"
+      - "[BENEFIT_2]"
+  - name: "[SERVICE_2]"
+    description: "[SERVICE_2_DESCRIPTION]"
+    benefits:
+      - "[BENEFIT_1]"
+      - "[BENEFIT_2]"
+
+target_customers:
+  - "[CUSTOMER_TYPE_1]"
+  - "[CUSTOMER_TYPE_2]"
+
+positioning_statement: >
+  [COMPANY_NAME] is the ideal partner for [IDEAL_CUSTOMER] who require
+  [PROBLEM_WE_SOLVE] and value [KEY_DIFFERENTIATOR].
+
+contact:
+  website: "https://[COMPANY_DOMAIN]"
+  email: "info@[COMPANY_DOMAIN]"
+  phone: "[PHONE_NUMBER]"
+
+meta:
+  last_updated: "2025-01-01"
+  verified_by: "LMO"
+
